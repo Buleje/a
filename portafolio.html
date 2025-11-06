@@ -1,0 +1,222 @@
+<!-- portafolio.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio de trabajos | Creativo Web</title>
+
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css">
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__text">
+        ¿Listo para llevar tu negocio a internet?
+      </span>
+      <div class="topbar__right">
+        <a href="tel:+51999999999" class="topbar__link">
+          <i class="ri-phone-fill"></i> +51 999 999 999
+        </a>
+        <a href="https://wa.me/51999999999" target="_blank" class="topbar__link">
+          <i class="ri-whatsapp-fill"></i> Escríbenos por WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html#inicio" class="header__brand">
+        <div class="brand__logo">
+          <span>I</span>
+        </div>
+        <div class="brand__text">
+          <span class="brand__title">Impulsa</span>
+          <span class="brand__subtitle">Agencia Digital</span>
+        </div>
+      </a>
+
+     <nav class="nav" id="mainNav">
+  <ul class="nav__list">
+    <li><a href="index.html#inicio" class="nav__link">Inicio</a></li>
+    <li><a href="index.html#por-que" class="nav__link">Por qué elegirnos</a></li>
+    <li><a href="index.html#clientes" class="nav__link">Clientes</a></li>
+    <li><a href="index.html#precios" class="nav__link">Precios</a></li>
+    <li><a href="index.html#rubros" class="nav__link">Rubros</a></li>
+    <li><a href="index.html#faq" class="nav__link">FAQ</a></li>
+    <li><a href="portafolio.html" class="nav__link active">Portafolio</a></li>
+    <li><a href="index.html#contacto" class="nav__link nav__link--btn">Contáctanos</a></li>
+  </ul>
+</nav>
+
+
+      <button class="header__toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PORTAFOLIO PAGE -->
+  <main class="portfolio-page-main">
+    <section class="section portfolio-page">
+      <div class="container">
+        <header class="section__header">
+          <h2>Portafolio de trabajos realizados</h2>
+          <p>Explora algunos de los sitios web, tiendas virtuales y aulas virtuales desarrolladas para nuestros clientes.</p>
+        </header>
+
+        <!-- Filtros -->
+        <div class="portfolio-filters">
+          <button class="portfolio-filter-btn active" data-filter="all">
+            <i class="ri-computer-line"></i> Página Web
+          </button>
+          <button class="portfolio-filter-btn" data-filter="tienda">
+            <i class="ri-shopping-bag-3-line"></i> Tienda Virtual
+          </button>
+          <button class="portfolio-filter-btn" data-filter="aula">
+            <i class="ri-graduation-cap-line"></i> Aula Virtual
+          </button>
+        </div>
+
+        <!-- GRID PORTAFOLIO -->
+        <div class="portfolio-page-grid" id="portfolioGrid">
+          <!-- PÁGINA WEB -->
+          <article class="portfolio-card" data-category="pagina">
+            <div class="portfolio-card__screen">
+              <img src="https://via.placeholder.com/600x340?text=ALONDRA+CUISINE" alt="Alondra Cuisine" />
+            </div>
+            <h3 class="portfolio-card__name">ALONDRA CUISINE</h3>
+            <a href="#" target="_blank" class="btn btn--secondary portfolio-card__btn">Ver sitio web</a>
+          </article>
+
+          <article class="portfolio-card" data-category="pagina">
+            <div class="portfolio-card__screen">
+              <img src="https://via.placeholder.com/600x340?text=ESTUDIO+SOFICO" alt="Estudio Sofico" />
+            </div>
+            <h3 class="portfolio-card__name">ESTUDIO SOFICO</h3>
+            <a href="#" target="_blank" class="btn btn--secondary portfolio-card__btn">Ver sitio web</a>
+          </article>
+
+          <article class="portfolio-card" data-category="pagina">
+            <div class="portfolio-card__screen">
+              <img src="https://via.placeholder.com/600x340?text=MBE+PROYECTOS" alt="MBE Proyectos" />
+            </div>
+            <h3 class="portfolio-card__name">MBE PROYECTOS</h3>
+            <a href="#" target="_blank" class="btn btn--secondary portfolio-card__btn">Ver sitio web</a>
+          </article>
+
+          <article class="portfolio-card" data-category="pagina">
+            <div class="portfolio-card__screen">
+              <img src="https://via.placeholder.com/600x340?text=ACQUAPER" alt="Acquaper" />
+            </div>
+            <h3 class="portfolio-card__name">ACQUAPER</h3>
+            <a href="#" target="_blank" class="btn btn--secondary portfolio-card__btn">Ver sitio web</a>
+          </article>
+
+          <article class="portfolio-card" data-category="pagina">
+            <div class="portfolio-card__screen">
+              <img src="https://via.placeholder.com/600x340?text=DOUGLASTAROT" alt="Douglastarot" />
+            </div>
+            <h3 class="portfolio-card__name">DOUGLASTAROT</h3>
+            <a href="#" target="_blank" class="btn btn--secondary portfolio-card__btn">Ver sitio web</a>
+          </article>
+
+          <article class="portfolio-card" data-category="pagina">
+            <div class="portfolio-card__screen">
+              <img src="https://via.placeholder.com/600x340?text=LA+NANA" alt="La Nana" />
+            </div>
+            <h3 class="portfolio-card__name">LA NANA</h3>
+            <a href="#" target="_blank" class="btn btn--secondary portfolio-card__btn">Ver sitio web</a>
+          </article>
+
+          <!-- TIENDA VIRTUAL -->
+          <article class="portfolio-card" data-category="tienda">
+            <div class="portfolio-card__screen">
+              <img src="https://via.placeholder.com/600x340?text=TIENDA+NATURA" alt="Tienda Natura" />
+            </div>
+            <h3 class="portfolio-card__name">TIENDA NATURA</h3>
+            <a href="#" target="_blank" class="btn btn--secondary portfolio-card__btn">Ver tienda virtual</a>
+          </article>
+
+          <article class="portfolio-card" data-category="tienda">
+            <div class="portfolio-card__screen">
+              <img src="https://via.placeholder.com/600x340?text=E-COMMERCE+MODA" alt="Ecommerce Moda" />
+            </div>
+            <h3 class="portfolio-card__name">E-COMMERCE MODA</h3>
+            <a href="#" target="_blank" class="btn btn--secondary portfolio-card__btn">Ver tienda virtual</a>
+          </article>
+
+          <!-- AULA VIRTUAL -->
+          <article class="portfolio-card" data-category="aula">
+            <div class="portfolio-card__screen">
+              <img src="https://via.placeholder.com/600x340?text=COLEGIO+ANDES" alt="Colegio Andes" />
+            </div>
+            <h3 class="portfolio-card__name">COLEGIO ANDES</h3>
+            <a href="#" target="_blank" class="btn btn--secondary portfolio-card__btn">Ver aula virtual</a>
+          </article>
+
+          <article class="portfolio-card" data-category="aula">
+            <div class="portfolio-card__screen">
+              <img src="https://via.placeholder.com/600x340?text=ACADEMIA+VIRTUAL" alt="Academia virtual" />
+            </div>
+            <h3 class="portfolio-card__name">ACADEMIA VIRTUAL</h3>
+            <a href="#" target="_blank" class="btn btn--secondary portfolio-card__btn">Ver aula virtual</a>
+          </article>
+        </div>
+
+        <div class="section__centered">
+          <a href="https://wa.me/51999999999" target="_blank" class="btn btn--primary">
+            Ver más trabajos por WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <div class="brand__logo brand__logo--footer">
+          <span>C</span>
+        </div>
+        <span class="footer__brand-name">Creativo Web</span>
+      </div>
+      <div class="footer__links">
+        <a href="index.html#inicio">Diseño web</a>
+        <a href="index.html#precios">Diseño de tienda virtual</a>
+        <a href="index.html#rubros">Diseño de logotipos</a>
+        <a href="portafolio.html">Portafolio Web</a>
+      </div>
+      <p class="footer__copy">© 2025 Creativo Web · Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE WHATSAPP -->
+  <a href="https://wa.me/51999999999" target="_blank" class="floating-whatsapp" aria-label="WhatsApp">
+    <i class="ri-whatsapp-fill"></i>
+  </a>
+
+  <!-- BOTÓN SCROLL TOP -->
+  <button class="scroll-top" id="scrollTopBtn" aria-label="Ir arriba">
+    <i class="ri-arrow-up-s-line"></i>
+  </button>
+
+  <!-- JS -->
+  <script src="main.js"></script>
+</body>
+</html>
